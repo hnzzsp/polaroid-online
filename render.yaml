@@ -1,0 +1,21 @@
+# Render 基础设施即代码
+# 在 Render 创建 Web Service 时选这个仓库，Render 会自动读取本文件完成配置。
+services:
+  - type: web
+    name: polaroid-online
+    displayName: 拍立得 · 在线模板工坊
+    env: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /tmp/polaroid-data
