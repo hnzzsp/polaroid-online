@@ -1,0 +1,13 @@
+{
+  "name": "polaroid-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "拍立得 · 在线模板工坊（公共素材墙 + 个人标识）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
